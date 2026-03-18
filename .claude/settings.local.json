@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:code.claude.com)",
+      "Bash(ls -lh /Users/hirabayashiyutaro/Documents/development/time-tracker-pro/*.md)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
